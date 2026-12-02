@@ -1,0 +1,55 @@
+# Daily Inbox Summary
+
+新增/候选论文数量：79
+
+## 候选论文
+- NeXus as a Community Standard for Data Interoperability in Experimental Materials Science (2026) | http://arxiv.org/abs/2612.02200v1
+- The Temporal-Semantic Graph: Topological Modeling of Narrative Evolution in Political Discourse (2026) | http://arxiv.org/abs/2612.01877v1
+- Learned Fusion of Per-Pair RF Images for Object Identification in Non-Coherent ISAC Networks (2026) | http://arxiv.org/abs/2612.01454v1
+- Deadlock-Free Parallel Regions for Projected Workflows (2026) | http://arxiv.org/abs/2612.01334v1
+- The MAY-preorder for Timed Systems with Asynchronous Communication (2026) | http://arxiv.org/abs/2612.01330v1
+- Towards Transparent Semantic Communications: The Role of Explainable AI and VLMs in 6G (2026) | http://arxiv.org/abs/2612.00659v1
+- SciKGDash: The Human-in-the-Loop Curation Dashboard for the Open Research Knowledge Graph (2026) | http://arxiv.org/abs/2611.41782v1
+- From Sequential to Dataflow: Formally-verified Compilation for Concurrent and Distributed Architectures (2026) | http://arxiv.org/abs/2611.40888v1
+- CoreFi: A Core Calculus for Embedded Systems with Bounded Shared-Memory Channels (2026) | http://arxiv.org/abs/2611.40661v1
+- Towards Agentic Embodied Intelligence (2026) | http://arxiv.org/abs/2611.40518v1
+- Semantic Communications for 6G: From Deep Joint Source-Channel Coding to Foundation Models and Agentic AI (2026) | http://arxiv.org/abs/2611.39522v1
+- ARGUS: Agentic Reasoning over Grounded, Unified Semantics for Autonomous Vehicle Networks (2026) | http://arxiv.org/abs/2611.36793v1
+- Information Value-Based Communications for Remote Inference over Wireless Networks (2026) | http://arxiv.org/abs/2611.36456v1
+- Information Value-Driven Neurosymbolic Scheduling for Wireless Physical AI Inference (2026) | http://arxiv.org/abs/2611.35533v1
+- PAVE: Preference-Aligned Visual Egocentric Learning for the Blind and Low-Vision Users (2026) | http://arxiv.org/abs/2611.32996v1
+- Evaluating Persona Consistency in LLM User Simulators Without External Reference Annotations (2026) | http://arxiv.org/abs/2611.30280v1
+- Is Classical Error Control Ready for IMT-2030? Information-Loss Interfaces in Channel Estimation, FEC, CRC, and ARQ for Machine-Type Services (2026) | http://arxiv.org/abs/2611.29842v1
+- Beyond Raw IQ: Compact Semantic Representations for Task Oriented Automatic Modulation Classification (2026) | http://arxiv.org/abs/2611.28813v1
+- Channel-Aware Codebook Design for Task-Oriented Token Communication Over Wireless Networks (2026) | http://arxiv.org/abs/2611.26038v1
+- Soft biological and bio-inspired materials (2026) | http://arxiv.org/abs/2611.25959v1
+- Compact Rotated-Wire Parasitic Composites for Enhanced-Gain Circularly Polarized Radiation from a Single-Fed Straight Dipole (2026) | http://arxiv.org/abs/2612.00343v1
+- Edge Computing for IoT-Enabled Smart Cities: A Review of Middleware, Explainable AI, and User Behavior Analytics (2026) | http://arxiv.org/abs/2611.23310v1
+- Reference-Dependent Utility Optimization for Goal-Oriented Communication Systems (2026) | http://arxiv.org/abs/2611.12480v1
+- Semantic Extraction Framework for Goal-Oriented V2X Communication Supporting Safe Intersection Passage (2026) | http://arxiv.org/abs/2611.09118v1
+- Operational Indirect Rate-Distortion Functions for Classification Tasks (2026) | http://arxiv.org/abs/2611.07946v1
+- On the Optimality of Implicit Feedback in Markov Decision Processes over Imperfect Links (2026) | http://arxiv.org/abs/2611.06365v1
+- Building a Method: Challenges and Lessons from Developing an Impact Evaluation Framework for Public Investment in Open Source Software (2026) | http://arxiv.org/abs/2611.06281v1
+- AI-Aided and AI-Oriented Integrated Sensing, Communication, and Computation: A Survey (2026) | http://arxiv.org/abs/2611.01521v1
+- Crossing the Chasm: Bridging Visual Augmentations and Designer Intent (2026) | http://arxiv.org/abs/2610.38782v1
+- XL MIMO Extreme Learning Machines: Wave-Domain Inference with Stacked Metasurfaces (2026) | http://arxiv.org/abs/2610.35469v1
+- Krum-Inspired Central Teacher Selection and Residual Channel Bottlenecks for Efficient DeepSC (2026) | http://arxiv.org/abs/2609.13405v1
+- Where to Defend? Layer-Wise Adversarial Training for Robust Transformer-Based Semantic Communications (2026) | http://arxiv.org/abs/2609.13128v1
+- Semantic-Aware Sub-Band Allocation for Terahertz Communications (2026) | http://arxiv.org/abs/2608.30984v1
+- Flexible Deep Joint Source-Channel Coding: A Vibrotactile Example (2026) | http://arxiv.org/abs/2608.15070v1
+- Compressibility is not Feedback: A Random-access Gap in Causal Semantic Repair (2026) | http://arxiv.org/abs/2609.25020v2
+- SignDeepSC: A Semantic Signature-based Approach for Robust Semantic Communication (2026) | http://arxiv.org/abs/2607.25676v1
+- Structured Spectral Compression based Low-Bitrate Secure Speech Communications for Internet of Things assisted Non-Terrestrial Networks (2026) | http://arxiv.org/abs/2607.19092v1
+- Semantic Communications in the THz Band (2026) | http://arxiv.org/abs/2607.07455v1
+- Image Semantic Communication with Quadtree Partition-based Coding (2025) | http://arxiv.org/abs/2512.05395v1
+- VQ-VAE Based Digital Semantic Communication with Importance-Aware OFDM Transmission (2025) | http://arxiv.org/abs/2508.08686v2
+- Morphodynamic domains enable integration of live morphometrics and spatial transcriptomics (2026) | https://doi.org/10.1016/j.celrep.2026.118285
+- An SNR-Aware Lightweight Semantic Communication Framework for Efficient Wireless Text Transmission Using TF-IDF-Based Semantic Compression (2026) | https://www.jsrtjournal.com/index.php/JSRT/article/view/591
+- Energy-Efficient Mobile Embodied Agent Network (MEAN) over Wireless Communications (2026) | https://arxiv.org/abs/2611.37675
+- Semantic and Task-Oriented Encoder/Decoder Pair for IoT Sensors (2026) | https://doi.org/10.5281/zenodo.24544055
+- Semantic Communication via Federated Learning with Knowledge-Enhanced Networks and Privacy (2026) | https://arxiv.org/abs/2611.28920
+- OMNIS+: Semantic RAN Slicing and Quantization for Dynamic Split Neural Networks (2026) | https://arxiv.org/abs/2611.23977
+- Multimodal Semantic Communication using Shared and Unique Representation Decomposition (2026) | https://arxiv.org/abs/2611.15357
+- ParaJSCC: A Parameterized Framework for Reusable Multimodal Joint Source–Channel Coding (2026) | https://doi.org/10.1145/3767308.3836537
+- LimoBench: How Street Smart Are Large Language Models? (2026) | http://arxiv.org/abs/2611.31682v1
+- AEP:Towards Trustworthy Agent Communication, Networking, and Collaboration (2026) | http://arxiv.org/abs/2611.29598v1
