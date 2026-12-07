@@ -1,6 +1,6 @@
 # Daily Inbox Summary
 
-新增/候选论文数量：75
+新增/候选论文数量：74
 
 ## 候选论文
 - Training-Free Channel Denoising for Semantic Communication via Orthogonal Precoding (2026) | http://arxiv.org/abs/2612.06743v1
@@ -49,7 +49,7 @@
 - Semantic Communication via Federated Learning with Knowledge-Enhanced Networks and Privacy (2026) | https://arxiv.org/abs/2611.28920
 - OMNIS+: Semantic RAN Slicing and Quantization for Dynamic Split Neural Networks (2026) | https://arxiv.org/abs/2611.23977
 - Multimodal Semantic Communication using Shared and Unique Representation Decomposition (2026) | https://arxiv.org/abs/2611.15357
-- ParaJSCC: A Parameterized Framework for Reusable Multimodal Joint Source–Channel Coding (2026) | https://doi.org/10.1145/3767308.3836537
 - LimoBench: How Street Smart Are Large Language Models? (2026) | http://arxiv.org/abs/2611.31682v1
 - AEP:Towards Trustworthy Agent Communication, Networking, and Collaboration (2026) | http://arxiv.org/abs/2611.29598v1
 - Motoric signatures to detect original authorship versus cognitive effort in instructed motor responses of an emerging speaker with ASD (2026) | http://arxiv.org/abs/2611.29594v1
+- Sparse Visual Aggregation and Direction-Aware Temporal Encoding for Zero-Shot Neural Visual Decoding (2026) | http://arxiv.org/abs/2611.23991v3

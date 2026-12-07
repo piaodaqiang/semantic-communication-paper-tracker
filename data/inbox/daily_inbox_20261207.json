@@ -12,13 +12,13 @@
     "pdf_url": "https://arxiv.org/pdf/2612.06743v1",
     "abstract": "Semantic communication transmits task-relevant representations for image reconstruction, yet wireless impair- ments, including noise, fading, and burst erasures, as well as low-precision quantization, substantially degrade reconstruction quality. While existing studies leverage diffusion models to denoise received semantic representations, most rely on multistep denoising tailored to additive Gaussian noise, limiting their gen- eralization to burst erasures and quantization. To address these limitations, we propose a simple yet effective approach based on randomized Hadamard precoding. Applying this orthogonal transform at the transmitter and its inverse at the receiver spreads each symbol error across the components of its transform block. Under fading, burst erasures, and quantization, this redis- tribution brings the measured component-wise error distribution closer to the Gaussian distribution assumed in diffusion training. The receiver then uses the estimated residual noise level to select the corresponding starting step on the diffusion schedule. Consequently, reconstruction quality improves without retraining the denoiser or the codec, even for a codec trained in the absence of simulated channel noise. In experiments at equal transmit power and rate (0 dB SNR), our method outperforms the default diffusion baseline in mean peak signal-to-noise ratio (PSNR) over both Gaussian and Rayleigh block-fading channels, using only 4 denoising steps instead of 93 (4.3% of the baseline budget). At this four-step budget, it reduces mean Learned Perceptual Image Patch Similarity (LPIPS) by 6.1% under Gaussian noise, 12.1% under Rayleigh block fading, and 6.3% under one-bit quantization. Under 25% burst erasures, a single denoising step (1.1% of the baseline budget) reduces LPIPS by 18.0%",
     "arxiv_comment": "",
-    "keywords": "semantic communication; semantic communications",
+    "keywords": "semantic communication; semantic communications; DeepSC",
     "is_open_source": false,
     "open_source_status": "not_detected",
     "code_url": "",
     "project_url": "",
     "candidate_code_urls": "",
-    "open_source_evidence": "",
+    "open_source_evidence": "open_access_pdf",
     "application_scenario": "未分类",
     "technical_framework": "未分类",
     "task_type": "",
@@ -26,7 +26,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-07T09:32:19.436350+00:00"
+    "last_checked_at": "2026-12-07T10:42:45.375618+00:00"
   },
   {
     "paper_id": "arxiv:2612.05952v1",
@@ -55,7 +55,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-07T09:32:19.436447+00:00"
+    "last_checked_at": "2026-12-07T10:42:45.375711+00:00"
   },
   {
     "paper_id": "arxiv:2612.05528v1",
@@ -84,7 +84,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-07T09:32:19.436520+00:00"
+    "last_checked_at": "2026-12-07T10:42:45.375756+00:00"
   },
   {
     "paper_id": "arxiv:2612.05427v2",
@@ -113,7 +113,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-07T09:32:19.436584+00:00"
+    "last_checked_at": "2026-12-07T10:42:45.375796+00:00"
   },
   {
     "paper_id": "arxiv:2612.04878v1",
@@ -142,7 +142,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-07T09:32:19.436651+00:00"
+    "last_checked_at": "2026-12-07T10:42:45.375837+00:00"
   },
   {
     "paper_id": "arxiv:2612.04296v1",
@@ -171,7 +171,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-07T09:32:19.436741+00:00"
+    "last_checked_at": "2026-12-07T10:42:45.375892+00:00"
   },
   {
     "paper_id": "arxiv:2612.03923v1",
@@ -200,7 +200,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-07T09:32:19.436800+00:00"
+    "last_checked_at": "2026-12-07T10:42:45.375926+00:00"
   },
   {
     "paper_id": "arxiv:2612.04437v1",
@@ -229,7 +229,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-07T09:32:19.436866+00:00"
+    "last_checked_at": "2026-12-07T10:42:45.375965+00:00"
   },
   {
     "paper_id": "arxiv:2612.02690v1",
@@ -258,7 +258,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-07T09:32:19.436938+00:00"
+    "last_checked_at": "2026-12-07T10:42:45.376006+00:00"
   },
   {
     "paper_id": "arxiv:2612.02200v1",
@@ -287,7 +287,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-07T09:32:19.437043+00:00"
+    "last_checked_at": "2026-12-07T10:42:45.376069+00:00"
   },
   {
     "paper_id": "arxiv:2611.39522v1",
@@ -316,7 +316,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-07T09:32:30.724517+00:00"
+    "last_checked_at": "2026-12-07T10:42:56.954352+00:00"
   },
   {
     "paper_id": "arxiv:2611.36793v1",
@@ -345,7 +345,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-07T09:32:30.724597+00:00"
+    "last_checked_at": "2026-12-07T10:42:56.954402+00:00"
   },
   {
     "paper_id": "arxiv:2611.36456v1",
@@ -374,7 +374,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-07T09:32:30.724672+00:00"
+    "last_checked_at": "2026-12-07T10:42:56.954450+00:00"
   },
   {
     "paper_id": "arxiv:2611.35533v1",
@@ -403,7 +403,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-07T09:32:30.724747+00:00"
+    "last_checked_at": "2026-12-07T10:42:56.954495+00:00"
   },
   {
     "paper_id": "arxiv:2611.32996v1",
@@ -432,7 +432,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-07T09:32:30.724828+00:00"
+    "last_checked_at": "2026-12-07T10:42:56.954545+00:00"
   },
   {
     "paper_id": "arxiv:2611.30280v1",
@@ -461,7 +461,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-07T09:32:30.724887+00:00"
+    "last_checked_at": "2026-12-07T10:42:56.954582+00:00"
   },
   {
     "paper_id": "arxiv:2611.29842v1",
@@ -490,7 +490,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-07T09:32:30.724944+00:00"
+    "last_checked_at": "2026-12-07T10:42:56.954617+00:00"
   },
   {
     "paper_id": "arxiv:2611.28813v1",
@@ -519,7 +519,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-07T09:32:30.725004+00:00"
+    "last_checked_at": "2026-12-07T10:42:56.954654+00:00"
   },
   {
     "paper_id": "arxiv:2611.26038v1",
@@ -548,7 +548,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-07T09:32:30.725068+00:00"
+    "last_checked_at": "2026-12-07T10:42:56.954709+00:00"
   },
   {
     "paper_id": "arxiv:2612.00343v1",
@@ -577,7 +577,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-07T09:32:36.362036+00:00"
+    "last_checked_at": "2026-12-07T10:43:02.899316+00:00"
   },
   {
     "paper_id": "arxiv:2611.23310v1",
@@ -606,7 +606,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-07T09:32:36.362117+00:00"
+    "last_checked_at": "2026-12-07T10:43:02.899369+00:00"
   },
   {
     "paper_id": "arxiv:2611.12480v1",
@@ -635,7 +635,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-07T09:32:36.362235+00:00"
+    "last_checked_at": "2026-12-07T10:43:02.899426+00:00"
   },
   {
     "paper_id": "arxiv:2611.09118v1",
@@ -664,7 +664,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-07T09:32:36.362294+00:00"
+    "last_checked_at": "2026-12-07T10:43:02.899456+00:00"
   },
   {
     "paper_id": "arxiv:2611.07946v1",
@@ -693,7 +693,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-07T09:32:36.362354+00:00"
+    "last_checked_at": "2026-12-07T10:43:02.899491+00:00"
   },
   {
     "paper_id": "arxiv:2611.06365v1",
@@ -722,7 +722,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-07T09:32:36.362430+00:00"
+    "last_checked_at": "2026-12-07T10:43:02.899532+00:00"
   },
   {
     "paper_id": "arxiv:2611.06281v1",
@@ -751,7 +751,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-07T09:32:36.362509+00:00"
+    "last_checked_at": "2026-12-07T10:43:02.899576+00:00"
   },
   {
     "paper_id": "arxiv:2611.01521v2",
@@ -780,7 +780,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-07T09:32:36.362596+00:00"
+    "last_checked_at": "2026-12-07T10:43:02.899622+00:00"
   },
   {
     "paper_id": "arxiv:2610.38782v1",
@@ -809,7 +809,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-07T09:32:36.362661+00:00"
+    "last_checked_at": "2026-12-07T10:43:02.899656+00:00"
   },
   {
     "paper_id": "arxiv:2610.35469v1",
@@ -838,7 +838,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-07T09:32:36.362750+00:00"
+    "last_checked_at": "2026-12-07T10:43:02.899719+00:00"
   },
   {
     "paper_id": "arxiv:2609.13405v1",
@@ -867,7 +867,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-07T09:32:42.010342+00:00"
+    "last_checked_at": "2026-12-07T10:43:08.562952+00:00"
   },
   {
     "paper_id": "arxiv:2609.13128v1",
@@ -896,7 +896,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-07T09:32:42.010453+00:00"
+    "last_checked_at": "2026-12-07T10:43:08.563016+00:00"
   },
   {
     "paper_id": "arxiv:2608.30984v1",
@@ -925,7 +925,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-07T09:32:42.010509+00:00"
+    "last_checked_at": "2026-12-07T10:43:08.563048+00:00"
   },
   {
     "paper_id": "arxiv:2608.15070v1",
@@ -954,7 +954,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-07T09:32:42.010571+00:00"
+    "last_checked_at": "2026-12-07T10:43:08.563082+00:00"
   },
   {
     "paper_id": "arxiv:2609.25020v2",
@@ -983,7 +983,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-07T09:32:42.010639+00:00"
+    "last_checked_at": "2026-12-07T10:43:08.563121+00:00"
   },
   {
     "paper_id": "arxiv:2607.25676v1",
@@ -1012,7 +1012,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-07T09:32:42.010711+00:00"
+    "last_checked_at": "2026-12-07T10:43:08.563164+00:00"
   },
   {
     "paper_id": "arxiv:2607.19092v1",
@@ -1041,7 +1041,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-07T09:32:42.010798+00:00"
+    "last_checked_at": "2026-12-07T10:43:08.563214+00:00"
   },
   {
     "paper_id": "arxiv:2607.07455v1",
@@ -1070,7 +1070,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-07T09:32:42.010848+00:00"
+    "last_checked_at": "2026-12-07T10:43:08.563242+00:00"
   },
   {
     "paper_id": "arxiv:2512.05395v1",
@@ -1099,7 +1099,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-07T09:32:42.010916+00:00"
+    "last_checked_at": "2026-12-07T10:43:08.563281+00:00"
   },
   {
     "paper_id": "arxiv:2508.08686v2",
@@ -1128,7 +1128,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-07T09:32:42.010985+00:00"
+    "last_checked_at": "2026-12-07T10:43:08.563322+00:00"
   },
   {
     "paper_id": "openalex:https://openalex.org/W7202378773",
@@ -1157,7 +1157,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-07T09:32:45.232482+00:00"
+    "last_checked_at": "2026-12-07T10:43:11.898127+00:00"
   },
   {
     "paper_id": "openalex:https://openalex.org/W7241621724",
@@ -1186,7 +1186,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-07T09:32:45.232596+00:00"
+    "last_checked_at": "2026-12-07T10:43:11.898188+00:00"
   },
   {
     "paper_id": "openalex:https://openalex.org/W7241651238",
@@ -1215,7 +1215,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-07T09:32:45.232746+00:00"
+    "last_checked_at": "2026-12-07T10:43:11.898282+00:00"
   },
   {
     "paper_id": "openalex:https://openalex.org/W7239742339",
@@ -1244,7 +1244,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-07T09:32:45.232933+00:00"
+    "last_checked_at": "2026-12-07T10:43:11.898405+00:00"
   },
   {
     "paper_id": "openalex:https://openalex.org/W7239392456",
@@ -1273,7 +1273,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-07T09:32:45.232980+00:00"
+    "last_checked_at": "2026-12-07T10:43:11.898432+00:00"
   },
   {
     "paper_id": "openalex:https://openalex.org/W7236685348",
@@ -1302,7 +1302,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-07T09:32:45.233064+00:00"
+    "last_checked_at": "2026-12-07T10:43:11.898486+00:00"
   },
   {
     "paper_id": "openalex:https://openalex.org/W7226039354",
@@ -1331,36 +1331,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-07T09:32:45.233134+00:00"
-  },
-  {
-    "paper_id": "openalex:https://openalex.org/W7203714278",
-    "title": "ParaJSCC: A Parameterized Framework for Reusable Multimodal Joint Source–Channel Coding",
-    "authors": "Kemi Chen; Mingkai Chen; Youjia Chen; Qian Liu; Wei Gao; Tiesong Zhao",
-    "year": 2026,
-    "venue": "ACM International Conference on Multimedia (ACM MM)",
-    "source": "OpenAlex",
-    "doi": "10.1145/3767308.3836537",
-    "arxiv_id": "2608.15066",
-    "paper_url": "https://doi.org/10.1145/3767308.3836537",
-    "pdf_url": "https://doi.org/10.1145/3767308.3836537",
-    "abstract": "Multimodal signals, such as visual, audio, and tactile data, are increasingly maintained as persistent digital assets in immersive communication systems and digital twins. In these settings, the same multimodal content is repeatedly accessed by heterogeneous receivers with varying modality and bandwidth requirements. Existing compression and Joint Source-Channel Coding (JSCC) methods typically follow a per-request encoding paradigm, resulting in redundant computation and low efficiency during repeated access. To address this issue, we propose ParaJSCC, a multimodal JSCC framework designed for reusable representation serving. ParaJSCC converts each multimodal sample offline at the cloud/content server into a compact, quantized parameter package, which is then stored at the edge serving node for low-latency access. During serving, only the subset required by the current request is transmitted over the wireless channel, followed by lightweight decoding at the receiver. The framework employs a progressive shared-private parameterization to support modality-selective transmission and scalable reconstruction under varying bandwidth constraints. Experiments on multimodal datasets show that ParaJSCC significantly reduces online latency (e.g., from 17.18 ms to 4.34 ms for image-only requests and from 43.96 ms to 11.21 ms for full multimodal requests) and transmission rate (by 47.8%--51.2% for selective requests), while maintaining strong reconstruction quality under noisy channels.",
-    "arxiv_comment": "",
-    "keywords": "DeepSC",
-    "is_open_source": false,
-    "open_source_status": "not_detected",
-    "code_url": "",
-    "project_url": "",
-    "candidate_code_urls": "",
-    "open_source_evidence": "open_access_pdf",
-    "application_scenario": "未分类",
-    "technical_framework": "未分类",
-    "task_type": "",
-    "modality": "",
-    "relevance_score": 0.0,
-    "curation_status": "inbox",
-    "notes": "",
-    "last_checked_at": "2026-12-07T09:32:45.233218+00:00"
+    "last_checked_at": "2026-12-07T10:43:11.898532+00:00"
   },
   {
     "paper_id": "arxiv:2611.31682v1",
@@ -1389,7 +1360,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-07T09:32:47.573395+00:00"
+    "last_checked_at": "2026-12-07T10:43:14.167544+00:00"
   },
   {
     "paper_id": "arxiv:2611.29598v1",
@@ -1418,7 +1389,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-07T09:32:47.573484+00:00"
+    "last_checked_at": "2026-12-07T10:43:14.167589+00:00"
   },
   {
     "paper_id": "arxiv:2611.29594v1",
@@ -1447,7 +1418,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-07T09:32:47.573567+00:00"
+    "last_checked_at": "2026-12-07T10:43:14.167630+00:00"
   },
   {
     "paper_id": "arxiv:2611.23991v3",
@@ -1476,7 +1447,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-07T09:32:47.573647+00:00"
+    "last_checked_at": "2026-12-07T10:43:14.167684+00:00"
   },
   {
     "paper_id": "arxiv:2612.03916v1",
@@ -1505,7 +1476,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-07T09:32:53.056007+00:00"
+    "last_checked_at": "2026-12-07T10:43:19.915846+00:00"
   },
   {
     "paper_id": "arxiv:2612.01327v1",
@@ -1534,7 +1505,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-07T09:32:53.056077+00:00"
+    "last_checked_at": "2026-12-07T10:43:19.915879+00:00"
   },
   {
     "paper_id": "arxiv:2612.01105v1",
@@ -1563,7 +1534,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-07T09:32:53.056176+00:00"
+    "last_checked_at": "2026-12-07T10:43:19.915925+00:00"
   },
   {
     "paper_id": "arxiv:2612.00659v1",
@@ -1592,7 +1563,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-07T09:32:53.056271+00:00"
+    "last_checked_at": "2026-12-07T10:43:19.915965+00:00"
   },
   {
     "paper_id": "arxiv:2611.34550v1",
@@ -1621,7 +1592,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-07T09:32:53.056494+00:00"
+    "last_checked_at": "2026-12-07T10:43:19.916085+00:00"
   },
   {
     "paper_id": "arxiv:2611.34184v1",
@@ -1650,7 +1621,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-07T09:32:53.056566+00:00"
+    "last_checked_at": "2026-12-07T10:43:19.916124+00:00"
   },
   {
     "paper_id": "arxiv:2611.34175v1",
@@ -1679,7 +1650,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-07T09:32:53.056627+00:00"
+    "last_checked_at": "2026-12-07T10:43:19.916157+00:00"
   },
   {
     "paper_id": "arxiv:2612.07980v1",
@@ -1708,7 +1679,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-07T09:32:58.710087+00:00"
+    "last_checked_at": "2026-12-07T10:43:25.785238+00:00"
   },
   {
     "paper_id": "arxiv:2612.07906v1",
@@ -1737,7 +1708,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-07T09:32:58.710166+00:00"
+    "last_checked_at": "2026-12-07T10:43:25.785285+00:00"
   },
   {
     "paper_id": "arxiv:2612.07476v1",
@@ -1766,7 +1737,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-07T09:32:58.710252+00:00"
+    "last_checked_at": "2026-12-07T10:43:25.785323+00:00"
   },
   {
     "paper_id": "arxiv:2612.07400v1",
@@ -1795,7 +1766,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-07T09:32:58.710338+00:00"
+    "last_checked_at": "2026-12-07T10:43:25.785366+00:00"
   },
   {
     "paper_id": "arxiv:2612.07376v1",
@@ -1824,7 +1795,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-07T09:32:58.710403+00:00"
+    "last_checked_at": "2026-12-07T10:43:25.785399+00:00"
   },
   {
     "paper_id": "arxiv:2612.07101v1",
@@ -1853,7 +1824,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-07T09:32:58.710489+00:00"
+    "last_checked_at": "2026-12-07T10:43:25.785442+00:00"
   },
   {
     "paper_id": "arxiv:2612.07057v1",
@@ -1882,7 +1853,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-07T09:32:58.710580+00:00"
+    "last_checked_at": "2026-12-07T10:43:25.785488+00:00"
   },
   {
     "paper_id": "arxiv:2612.06880v1",
@@ -1911,7 +1882,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-07T09:32:58.710673+00:00"
+    "last_checked_at": "2026-12-07T10:43:25.785538+00:00"
   },
   {
     "paper_id": "arxiv:2612.06828v1",
@@ -1940,7 +1911,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-07T09:32:58.710758+00:00"
+    "last_checked_at": "2026-12-07T10:43:25.785586+00:00"
   },
   {
     "paper_id": "arxiv:2612.06803v1",
@@ -1969,7 +1940,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-07T09:32:58.710831+00:00"
+    "last_checked_at": "2026-12-07T10:43:25.785626+00:00"
   },
   {
     "paper_id": "arxiv:2612.06486v1",
@@ -1998,7 +1969,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-07T09:33:04.301459+00:00"
+    "last_checked_at": "2026-12-07T10:43:31.519723+00:00"
   },
   {
     "paper_id": "arxiv:2612.03408v1",
@@ -2027,7 +1998,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-07T09:33:04.301603+00:00"
+    "last_checked_at": "2026-12-07T10:43:31.519811+00:00"
   },
   {
     "paper_id": "arxiv:2611.40661v1",
@@ -2056,7 +2027,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-07T09:33:04.301690+00:00"
+    "last_checked_at": "2026-12-07T10:43:31.519857+00:00"
   },
   {
     "paper_id": "arxiv:2611.40521v1",
@@ -2085,7 +2056,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-07T09:33:04.301757+00:00"
+    "last_checked_at": "2026-12-07T10:43:31.519894+00:00"
   },
   {
     "paper_id": "arxiv:2611.34795v1",
@@ -2114,7 +2085,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-07T09:33:04.301916+00:00"
+    "last_checked_at": "2026-12-07T10:43:31.519984+00:00"
   },
   {
     "paper_id": "arxiv:2611.34163v2",
@@ -2143,7 +2114,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-07T09:33:04.302043+00:00"
+    "last_checked_at": "2026-12-07T10:43:31.520054+00:00"
   },
   {
     "paper_id": "arxiv:2611.33693v1",
@@ -2172,6 +2143,6 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-07T09:33:04.302117+00:00"
+    "last_checked_at": "2026-12-07T10:43:31.520094+00:00"
   }
 ]
