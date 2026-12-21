@@ -53,3 +53,6 @@
 - From mentoring to co-creation: research visions for trustworthy data \&amp; AI pipelines from the ADBIS 2025 doctoral consortium school (2026) | http://arxiv.org/abs/2612.24091v1
 - Qwen-Image-2.1: A General, Fast, and Strong Open Image Generation Foundation Model (2026) | http://arxiv.org/abs/2612.18943v1
 - VGTT: Feed-Forward Visual Geometry Token Transmission for 6G Immersive Communication (2026) | http://arxiv.org/abs/2612.18012v1
+
+## 抓取错误
+- arXiv:semantic communications: <HTTPError 429: 'Unknown Error'>

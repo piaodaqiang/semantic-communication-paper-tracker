@@ -12,7 +12,7 @@
     "pdf_url": "https://arxiv.org/pdf/2612.30883v1",
     "abstract": "Assurance cases are used across safety- and security-critical industries, and a range of standard notations have been developed to express them. However, these notations are documentation-oriented, for they are designed to communicate an argument to a human reviewer. Thus, notation standards strive to support a wide range of dialectic primitives and patterns, while leaving room for interpretation which can rely on the intuition and judgement of human experts. Efforts to give assurance cases a formal footing have proliferated, but they agree neither on notation nor on semantics, and propose specialized automatic analysis processes that don't generalize. We address this fragmentation by defining a common semantic domain for assurance cases: a minimal, notation-independent graphical model with precise semantics. This normal model is not meant to be used by reviewers, but rather by machines for automated analysis. Humans can still use a standard notation which can then be compiled into the normal model: a process that also forces tool developers to give a precise meaning to the standard notation. Over the normal model we define three semantics: support, propositional, and quantitative, and two Baconian analysis method that build on the support and propositional semantics. We provide algorithms for semantic and quantitative analysis. We show how common argumentation patterns, including defeaters and direct claim-to-claim relations, can be normalized onto the proposed model. Finally, we provide extensive validation results on synthetic and publicly available test cases.",
     "arxiv_comment": "39 pages",
-    "keywords": "semantic communication; semantic communications",
+    "keywords": "semantic communication",
     "is_open_source": false,
     "open_source_status": "not_detected",
     "code_url": "",
@@ -26,7 +26,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-21T06:58:13.853420+00:00"
+    "last_checked_at": "2026-12-21T08:03:03.755367+00:00"
   },
   {
     "paper_id": "arxiv:2612.30881v1",
@@ -41,7 +41,7 @@
     "pdf_url": "https://arxiv.org/pdf/2612.30881v1",
     "abstract": "UAV-enabled semantic communication~(SemCom) systems allow one device to offload per time slot and keep the semantic symbol count fixed, which wastes spectral resources and leaves compression gains on the table. This paper addresses both limitations by proposing a Non-Orthogonal Multiple Access (NOMA) assisted adaptive SemCom framework for multi-modal UAV mobile edge computing~(MEC) in low-altitude 3D urban environments. We jointly optimize NOMA power allocation, adaptive semantic symbol counts, UAV 3D trajectory, task offloading indicators, and computing resources through the proposed Adaptive NOMA-based Alternating and soft-Penalty Proximal Policy Optimization (ANA-P3O) algorithm, which combines an exact penalty-based discrete optimizer with soft penalty-based proximal policy optimization (PPO). Simulation results show that ANA-P3O achieves a reward gain of $25.86$ and a $2.1\\%$ task delay reduction over the PA-P3O baseline. The agent also discovers on its own that symbol counts should rise as the UAV nears devices and drop when distant, tying compression directly to trajectory, something a fixed-codec system fundamentally cannot do.",
     "arxiv_comment": "6 pages, 10 figures. Accepted for presentation at IEEE ANTS 2026",
-    "keywords": "semantic communication; semantic communications",
+    "keywords": "semantic communication",
     "is_open_source": false,
     "open_source_status": "not_detected",
     "code_url": "",
@@ -55,7 +55,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-21T06:58:13.853484+00:00"
+    "last_checked_at": "2026-12-21T08:03:03.755439+00:00"
   },
   {
     "paper_id": "arxiv:2612.30042v1",
@@ -70,7 +70,7 @@
     "pdf_url": "https://arxiv.org/pdf/2612.30042v1",
     "abstract": "Local Operations and Classical Communication (LOCC) protocols are fundamental to distributed quantum computation and quantum networking. In LOCC, parties may share entangled qubits in advance, perform quantum operations on their own qubits, and coordinate only through classical messages. Such protocols enable quantum-state transfer and entanglement-assisted gates between remote quantum processors. Verifying these protocols is essential, and it requires showing that the local actions of all parties, in every order the messages permit, jointly establish the intended global properties. Existing approaches verify communicating processes through behavioral equivalence or compose proofs of input-output properties for computation and communication steps under mutually exclusive Boolean guards. We propose LocQHL, a compositional Hoare logic that combines proofs of computation and communication to establish quantitative input-output guarantees under nondeterministic communication choices. Our distributed operational semantics separates scheduling nondeterminism from quantum measurement branching. On top of this semantics, we develop a proof system using classical-quantum (cq) assertions for local reasoning even when the global state is entangled. We prove soundness for both partial and total correctness. We also establish relative completeness under a compatibility condition that allows overlapping guards. We demonstrate the framework on canonical LOCC benchmarks, including quantum teleportation, entanglement swapping, and BBPSSW entanglement distillation. VeriLocQ, the first automated verifier for a Hoare logic of LOCC protocols, derives the Hoare triples of these protocols from their annotated programs. A Rocq artifact mechanizes the semantics, the proof rules, the soundness and completeness theorems, and the protocol proofs.",
     "arxiv_comment": "",
-    "keywords": "semantic communication; semantic communications",
+    "keywords": "semantic communication",
     "is_open_source": false,
     "open_source_status": "not_detected",
     "code_url": "",
@@ -84,7 +84,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-21T06:58:13.853541+00:00"
+    "last_checked_at": "2026-12-21T08:03:03.755512+00:00"
   },
   {
     "paper_id": "arxiv:2612.29959v1",
@@ -99,7 +99,7 @@
     "pdf_url": "https://arxiv.org/pdf/2612.29959v1",
     "abstract": "Occupancy world models (OWMs) forecast future 3D semantic occupancy grids over time by propagating latent states from an ego vehicle's observation history. However, ego-only forecasting is fundamentally observation-bounded: occluded or out-of-range scene elements cannot be reliably predicted even when they are visible to neighboring connected automated vehicles (CAVs). To address this gap, we propose CoWM-Forecast, a collaborative occupancy world model for communication-constrained 4D occupancy forecasting. CoTokenizer compresses dense semantic occupancy grids into discrete bird's-eye-view (BEV) token maps using a codebook shared across CAVs, enabling neighboring CAVs to transmit only compact token indices. CoFormer then performs collaborative latent forecasting through a Cross-Agent Context (CAC) Encoder and a Spatio-Temporal Propagation (STP) Decoder. The CAC Encoder aggregates pose-aligned current token representations from neighboring CAVs, while the STP Decoder leverages current and historical collaborative evidence to forecast future ego-centric occupancy states. Experiments on Co3SOP and CoHFF show that CoWM-Forecast consistently outperforms both single-vehicle world models and the multi-vehicle forecasting baseline given ground-truth future ego trajectories. Compared with the state-of-the-art occupancy forecasting baseline, CoWM-Forecast achieves relative improvements of 9.17% and 12.52% in semantic mean intersection over union (mIoU) averaged across the 1-, 2-, and 3-second forecasting horizons on Co3SOP and CoHFF, respectively. At the 3-second horizon, the corresponding relative improvements are 9.86% and 13.72%, respectively.",
     "arxiv_comment": "Accepted by AAAI 2027",
-    "keywords": "semantic communication; semantic communications; semantic encoding",
+    "keywords": "semantic communication; semantic encoding",
     "is_open_source": false,
     "open_source_status": "not_detected",
     "code_url": "",
@@ -113,7 +113,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-21T06:58:13.853595+00:00"
+    "last_checked_at": "2026-12-21T08:03:03.755583+00:00"
   },
   {
     "paper_id": "arxiv:2612.29375v1",
@@ -128,7 +128,7 @@
     "pdf_url": "https://arxiv.org/pdf/2612.29375v1",
     "abstract": "World action models (WAMs) jointly predict future video and actions, typically building on pretrained language-conditioned video models to yield generalist robot policies. Because WAMs are expensive to train, their numerous design choices remain largely under-studied, and new models often inherit them from prior work. We perform a large-scale study of WAMs, training over 200 policies and running over 3 million closed-loop trials on four benchmarks: LIBERO-based suites, RoboDojo, RoboLab, and MolmoSpaces. We first disentangle the three components that define WAMs: video pretraining, the joint video loss, and the conditioning of actions on the predicted future. Our findings show that, first, removing the video loss barely affects LIBERO but reduces RoboLab success from 38% to 3% when training on DROID. Second, video pretraining matters most under strong visual perturbations in low-data regimes, but its importance relative to the other components diminishes as data scales. Third, conditioning on future observations matters most for generalization. We also find that the choice of architecture for coupling video and action barely affects success but affects computational cost, whereas observation history and frozen vision-language model features strongly improve success. Visual representations also matter: heavy spatial compression in the video encoder hides the benefit of larger backbones, and semantic targets yield strong WAMs even without video pretraining. Combining these findings, our 1.3B WAM trained only on DROID reaches 49.9% on RoboLab and 53.6% on MolmoSpaces, ranking first on both and outperforming larger policies that rely on robot mid-training, with 15x less training compute than the next-best model. On RoboDojo, the same recipe ranks first among policies without robot pretraining. We hope that our findings and recipe help the community build strong and efficient WAMs.",
     "arxiv_comment": "",
-    "keywords": "semantic communication; semantic communications",
+    "keywords": "semantic communication",
     "is_open_source": false,
     "open_source_status": "not_detected",
     "code_url": "",
@@ -142,7 +142,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-21T06:58:13.853654+00:00"
+    "last_checked_at": "2026-12-21T08:03:03.755663+00:00"
   },
   {
     "paper_id": "arxiv:2612.29112v1",
@@ -157,7 +157,7 @@
     "pdf_url": "https://arxiv.org/pdf/2612.29112v1",
     "abstract": "Semantic communication seeks to transmit only task-relevant information. In practice, the available communication bandwidth, computing power, and task requirements are often unknown during model training and can change at deployment. A fixed-capacity semantic representation is therefore either over- or under-provisioned for the conditions it meets. This leads us to ask: can a single representation adapt its capacity to the task, the channel, and the device it encounters? Our answer is Matryoshka Semantic Learning (MSL): a nested semantic embedding where each prefix is independently sufficient for the downstream task, while later segments progressively refine the prediction. MSL adapts to the channel conditions, bandwidth and latency budgets, and device capabilities by transmitting more or fewer segments, requiring neither retraining nor extra inference computation. Across six tasks and three modalities, MSL leads all six tasks at -4,dB SNR, and every task on which a learned baseline was measured under 50% segment erasure. When each segment is lost with probability 0.5, MSL retains 99.0% of its full-delivery quality on average on five tasks, compared with 88.1% for U-DeepSC (strongest baseline). MSL uses 60% fewer parameters and 71% fewer GFLOPs than U-DeepSC. On a 5G New Radio link model with Rayleigh block fading, MSL matches U-DeepSC's image-classification accuracy with 50--94% fewer radio resources over the SNR range of 0--25 dB.",
     "arxiv_comment": "",
-    "keywords": "semantic communication; semantic communications; goal-oriented communication; DeepSC",
+    "keywords": "semantic communication; goal-oriented communication; DeepSC",
     "is_open_source": false,
     "open_source_status": "not_detected",
     "code_url": "",
@@ -171,7 +171,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-21T06:58:13.853699+00:00"
+    "last_checked_at": "2026-12-21T08:03:03.755723+00:00"
   },
   {
     "paper_id": "arxiv:2612.28785v1",
@@ -186,7 +186,7 @@
     "pdf_url": "https://arxiv.org/pdf/2612.28785v1",
     "abstract": "The Universal Composability (UC) framework supports modular security reasoning about cryptographic protocols. Its formal foundation is a system of interactive Turing machines. These low-level state machines offer little support for abstraction, making protocol descriptions cumbersome to write and understand. Cryptographers therefore typically specify protocols and their security goals in prose or informal pseudocode. Ambiguities in these specifications can obscure control flow and adversarial capabilities, allowing a security proof to establish guarantees that do not match the intended goal. We present UCFX, a typed language which uses effect handlers to express UC's cooperative control flow and adversarial interaction. Its syntax and type system enforce key constraints on communication between UC entities. We prove type safety and provide an implementation to illustrate how cryptographers can express, compose, and execute protocols and their security models with precise semantics. The expressiveness of UCFX is demonstrated by two case studies from the cryptographic literature, a secure channel construction and a classic result about the subtleties in defining security of digital signature schemes.",
     "arxiv_comment": "23 pages, plus appendices, 26 figures",
-    "keywords": "semantic communication; semantic communications",
+    "keywords": "semantic communication",
     "is_open_source": false,
     "open_source_status": "not_detected",
     "code_url": "",
@@ -200,7 +200,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-21T06:58:13.853743+00:00"
+    "last_checked_at": "2026-12-21T08:03:03.755777+00:00"
   },
   {
     "paper_id": "arxiv:2612.28501v1",
@@ -215,7 +215,7 @@
     "pdf_url": "https://arxiv.org/pdf/2612.28501v1",
     "abstract": "Attributed bipartite community search aims to retrieve a cohesive subgraph containing a user-specified query node while preserving attribute similarity and cross-type structural cohesiveness. Existing rule-based methods rely on predefined relevance or cohesiveness criteria, limiting their flexibility across queries. Learning-based methods improve representation capacity, but most target unipartite graphs and require transforming the bipartite structure into a unipartite graph, weakening cross-type interaction semantics. They also overlook how each newly added node affects the structural cohesiveness of the current community, potentially admitting incompatible nodes and degrading community quality. To address these limitations, we propose BiLCS, an offline-online neural framework for attributed bipartite community search. In the offline stage, BiLCS integrates structure-attribute induced higher-order random walks to construct a sparse higher-order affinity graph, and jointly optimizes two complementary differentiable cut objectives: Structure-Attribute Higher-order Normalized Cut promotes affinity compactness on the higher-order graph, while OrigBip preserves structural cohesiveness over the original bipartite incidence matrix. The learned representations can thus be reused across arbitrary queries without repeated neural propagation. In the online stage, we devise Bipartite-aware Local Conductance (BLC) to evaluate how each newly added node affects the structural cohesiveness of the current community, and combine it with query-adaptive affinity relevance, local higher-order affinity, and a conductance-based gating mechanism for reliable expansion. Extensive experiments on six attributed bipartite graphs against eleven baselines show the superiority of BiLCS.",
     "arxiv_comment": "",
-    "keywords": "semantic communication; semantic communications; semantic-aware communication",
+    "keywords": "semantic communication; semantic-aware communication",
     "is_open_source": false,
     "open_source_status": "not_detected",
     "code_url": "",
@@ -229,7 +229,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-21T06:58:13.853791+00:00"
+    "last_checked_at": "2026-12-21T08:03:03.755854+00:00"
   },
   {
     "paper_id": "arxiv:2612.28399v1",
@@ -244,7 +244,7 @@
     "pdf_url": "https://arxiv.org/pdf/2612.28399v1",
     "abstract": "Path patterns are the basic building blocks of GQL, the new ISO standard for querying property graphs. As the standard evolves, it is important to understand which path properties its patterns can express and which language-design choices dictate their limits. Earlier inexpressibility results use a pumping argument for one-way patterns that traverse edges only forward and share no variables across concatenation. We extend these results to all path patterns of Core GQL over graphs with one data value per node and edge, including those with backward traversals and shared variables. We translate patterns into symbolic register automata whose registers are their variables. This yields a memory lower bound: the values that every accepting run must retain lower-bound the registers of an automaton, and hence the variables of a normal-form pattern. We also analyze what iterations can communicate through a seam. We compare concatenation that shares nothing, the boundary node as in GQL, or a node, an edge, or nothing. Every sufficiently long match splits into pieces whose shared information is limited to what their seams supply, ruling out properties that require consecutive iterations to share more than their seam. Hence, no Core GQL path pattern matches exactly the paths whose node or edge values are pairwise distinct, or whose edge values are all equal or increase. Allowing an edge at a seam expresses the latter two properties and, with equality and order tests, makes the three semantics strictly ordered; it still does not express alternating node or edge values, despite their memory being only 2. The memory lower bound applies to every extension of GQL whose patterns compile into such automata.",
     "arxiv_comment": "17 pages, 5 figures",
-    "keywords": "semantic communication; semantic communications",
+    "keywords": "semantic communication",
     "is_open_source": false,
     "open_source_status": "not_detected",
     "code_url": "",
@@ -258,7 +258,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-21T06:58:13.853841+00:00"
+    "last_checked_at": "2026-12-21T08:03:03.755922+00:00"
   },
   {
     "paper_id": "arxiv:2612.28386v1",
@@ -273,7 +273,7 @@
     "pdf_url": "https://arxiv.org/pdf/2612.28386v1",
     "abstract": "Multi-UAV systems have emerged as key platforms for cooperative sensing and real-time edge intelligence in wireless networks. However, achieving reliable edge inference over constrained bandwidth and noisy wireless channels remains a fundamental challenge. Existing methods either transmit redundant multi-view features or rely on task-specific optimization objectives, which can compromise semantic consistency, particularly under low signal-to-noise ratio (SNR) conditions. To address these limitations, we propose an energy-calibrated semantic communication framework for multi-UAV systems, termed ECSC-MUAV, which enforces semantic alignment in the learned feature space. Specifically, a feature extractor maps observations into a shared representation space, followed by a lightweight encoder generating compact transmission features. To mitigate channel-induced distortions, we introduce an energy-based calibration module, EnergyNet, that models pairwise semantic compatibility between transmitted and received features, thereby promoting consistent representations across UAV observations. We further develop a selective retransmission strategy to progressively refine unreliable semantic features by requesting additional transmissions only for severely corrupted components, enabling adaptive robustness with minimal communication overhead. Experimental results demonstrate that ECSC-MUAV significantly improves inference accuracy and robustness under low-SNR conditions while reducing transmission cost compared to state-of-the-art methods. Our code is available at:https://github.com/exaud40/ecsc-muav.",
     "arxiv_comment": "https://ieeexplore.ieee.org/document/11841152",
-    "keywords": "semantic communication; semantic communications; task-oriented communication; semantic transmission; semantic channel coding",
+    "keywords": "semantic communication; task-oriented communication; semantic transmission; semantic channel coding",
     "is_open_source": false,
     "open_source_status": "not_detected",
     "code_url": "",
@@ -287,7 +287,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-21T06:58:13.853887+00:00"
+    "last_checked_at": "2026-12-21T08:03:03.755981+00:00"
   },
   {
     "paper_id": "arxiv:2612.26249v2",
@@ -316,7 +316,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-21T06:58:26.026229+00:00"
+    "last_checked_at": "2026-12-21T08:04:05.469820+00:00"
   },
   {
     "paper_id": "arxiv:2612.25655v1",
@@ -345,7 +345,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-21T06:58:26.026283+00:00"
+    "last_checked_at": "2026-12-21T08:04:05.469900+00:00"
   },
   {
     "paper_id": "arxiv:2612.24685v1",
@@ -374,7 +374,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-21T06:58:26.026323+00:00"
+    "last_checked_at": "2026-12-21T08:04:05.469959+00:00"
   },
   {
     "paper_id": "arxiv:2612.21433v1",
@@ -403,7 +403,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-21T06:58:26.026363+00:00"
+    "last_checked_at": "2026-12-21T08:04:05.470038+00:00"
   },
   {
     "paper_id": "arxiv:2612.20472v1",
@@ -432,7 +432,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-21T06:58:26.026416+00:00"
+    "last_checked_at": "2026-12-21T08:04:05.470118+00:00"
   },
   {
     "paper_id": "arxiv:2612.20041v1",
@@ -461,7 +461,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-21T06:58:26.026454+00:00"
+    "last_checked_at": "2026-12-21T08:04:05.470177+00:00"
   },
   {
     "paper_id": "arxiv:2612.19582v1",
@@ -490,7 +490,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-21T06:58:26.026515+00:00"
+    "last_checked_at": "2026-12-21T08:04:05.470252+00:00"
   },
   {
     "paper_id": "arxiv:2612.16691v1",
@@ -519,7 +519,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-21T06:58:26.026553+00:00"
+    "last_checked_at": "2026-12-21T08:04:05.470311+00:00"
   },
   {
     "paper_id": "arxiv:2612.15203v1",
@@ -548,7 +548,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-21T06:58:26.026596+00:00"
+    "last_checked_at": "2026-12-21T08:04:05.470369+00:00"
   },
   {
     "paper_id": "arxiv:2612.00343v1",
@@ -577,7 +577,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-21T06:58:31.896676+00:00"
+    "last_checked_at": "2026-12-21T08:04:23.350534+00:00"
   },
   {
     "paper_id": "arxiv:2611.23310v1",
@@ -606,7 +606,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-21T06:58:31.896717+00:00"
+    "last_checked_at": "2026-12-21T08:04:23.350592+00:00"
   },
   {
     "paper_id": "arxiv:2611.12480v1",
@@ -635,7 +635,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-21T06:58:31.896777+00:00"
+    "last_checked_at": "2026-12-21T08:04:23.350668+00:00"
   },
   {
     "paper_id": "arxiv:2611.09118v1",
@@ -664,7 +664,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-21T06:58:31.896808+00:00"
+    "last_checked_at": "2026-12-21T08:04:23.350715+00:00"
   },
   {
     "paper_id": "arxiv:2611.07946v1",
@@ -693,7 +693,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-21T06:58:31.896843+00:00"
+    "last_checked_at": "2026-12-21T08:04:23.350765+00:00"
   },
   {
     "paper_id": "arxiv:2611.06365v1",
@@ -722,7 +722,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-21T06:58:31.896884+00:00"
+    "last_checked_at": "2026-12-21T08:04:23.350856+00:00"
   },
   {
     "paper_id": "arxiv:2611.06281v1",
@@ -751,7 +751,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-21T06:58:31.896927+00:00"
+    "last_checked_at": "2026-12-21T08:04:23.350924+00:00"
   },
   {
     "paper_id": "arxiv:2611.01521v2",
@@ -780,7 +780,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-21T06:58:31.896973+00:00"
+    "last_checked_at": "2026-12-21T08:04:23.350993+00:00"
   },
   {
     "paper_id": "arxiv:2610.38782v1",
@@ -809,7 +809,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-21T06:58:31.897029+00:00"
+    "last_checked_at": "2026-12-21T08:04:23.351046+00:00"
   },
   {
     "paper_id": "arxiv:2609.13405v1",
@@ -838,7 +838,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-21T06:58:37.788558+00:00"
+    "last_checked_at": "2026-12-21T08:04:37.361877+00:00"
   },
   {
     "paper_id": "arxiv:2609.13128v1",
@@ -867,7 +867,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-21T06:58:37.788613+00:00"
+    "last_checked_at": "2026-12-21T08:04:37.361952+00:00"
   },
   {
     "paper_id": "arxiv:2608.30984v1",
@@ -896,7 +896,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-21T06:58:37.788649+00:00"
+    "last_checked_at": "2026-12-21T08:04:37.362002+00:00"
   },
   {
     "paper_id": "arxiv:2608.15070v2",
@@ -925,7 +925,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-21T06:58:37.788688+00:00"
+    "last_checked_at": "2026-12-21T08:04:37.362056+00:00"
   },
   {
     "paper_id": "arxiv:2609.25020v2",
@@ -954,7 +954,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-21T06:58:37.788729+00:00"
+    "last_checked_at": "2026-12-21T08:04:37.362114+00:00"
   },
   {
     "paper_id": "arxiv:2607.25676v1",
@@ -983,7 +983,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-21T06:58:37.788779+00:00"
+    "last_checked_at": "2026-12-21T08:04:37.362178+00:00"
   },
   {
     "paper_id": "arxiv:2607.19092v1",
@@ -1012,7 +1012,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-21T06:58:37.788831+00:00"
+    "last_checked_at": "2026-12-21T08:04:37.362252+00:00"
   },
   {
     "paper_id": "arxiv:2607.07455v1",
@@ -1041,7 +1041,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-21T06:58:37.788862+00:00"
+    "last_checked_at": "2026-12-21T08:04:37.362293+00:00"
   },
   {
     "paper_id": "arxiv:2512.05395v1",
@@ -1070,7 +1070,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-21T06:58:37.788905+00:00"
+    "last_checked_at": "2026-12-21T08:04:37.362349+00:00"
   },
   {
     "paper_id": "openalex:https://openalex.org/W7252414258",
@@ -1099,7 +1099,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-21T06:58:41.299334+00:00"
+    "last_checked_at": "2026-12-21T08:04:40.539009+00:00"
   },
   {
     "paper_id": "openalex:https://openalex.org/W7252476845",
@@ -1128,7 +1128,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-21T06:58:41.299402+00:00"
+    "last_checked_at": "2026-12-21T08:04:40.539092+00:00"
   },
   {
     "paper_id": "openalex:https://openalex.org/W7153971634",
@@ -1157,7 +1157,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-21T06:58:41.299452+00:00"
+    "last_checked_at": "2026-12-21T08:04:40.539157+00:00"
   },
   {
     "paper_id": "openalex:https://openalex.org/W7249667770",
@@ -1186,7 +1186,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-21T06:58:41.299513+00:00"
+    "last_checked_at": "2026-12-21T08:04:40.539232+00:00"
   },
   {
     "paper_id": "openalex:https://openalex.org/W7247340661",
@@ -1215,7 +1215,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-21T06:58:41.299576+00:00"
+    "last_checked_at": "2026-12-21T08:04:40.539314+00:00"
   },
   {
     "paper_id": "openalex:https://openalex.org/W7247610348",
@@ -1244,7 +1244,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-21T06:58:41.299612+00:00"
+    "last_checked_at": "2026-12-21T08:04:40.539358+00:00"
   },
   {
     "paper_id": "openalex:https://openalex.org/W7202378773",
@@ -1273,7 +1273,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-21T06:58:41.299668+00:00"
+    "last_checked_at": "2026-12-21T08:04:40.539428+00:00"
   },
   {
     "paper_id": "openalex:https://openalex.org/W7241621724",
@@ -1302,7 +1302,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-21T06:58:41.299736+00:00"
+    "last_checked_at": "2026-12-21T08:04:40.539517+00:00"
   },
   {
     "paper_id": "openalex:https://openalex.org/W7241995146",
@@ -1331,7 +1331,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-21T06:58:41.299793+00:00"
+    "last_checked_at": "2026-12-21T08:04:40.539588+00:00"
   },
   {
     "paper_id": "arxiv:2612.25798v1",
@@ -1360,7 +1360,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-21T06:58:43.841704+00:00"
+    "last_checked_at": "2026-12-21T08:04:53.633926+00:00"
   },
   {
     "paper_id": "arxiv:2612.24091v1",
@@ -1389,7 +1389,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-21T06:58:43.841753+00:00"
+    "last_checked_at": "2026-12-21T08:04:53.633990+00:00"
   },
   {
     "paper_id": "arxiv:2612.18943v1",
@@ -1418,7 +1418,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-21T06:58:43.841856+00:00"
+    "last_checked_at": "2026-12-21T08:04:53.634126+00:00"
   },
   {
     "paper_id": "arxiv:2612.18012v1",
@@ -1447,7 +1447,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-21T06:58:43.841904+00:00"
+    "last_checked_at": "2026-12-21T08:04:53.634190+00:00"
   },
   {
     "paper_id": "arxiv:2612.17858v1",
@@ -1476,7 +1476,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-21T06:58:43.841962+00:00"
+    "last_checked_at": "2026-12-21T08:04:53.634261+00:00"
   },
   {
     "paper_id": "arxiv:2612.16498v1",
@@ -1505,7 +1505,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-21T06:58:43.842032+00:00"
+    "last_checked_at": "2026-12-21T08:04:53.634325+00:00"
   },
   {
     "paper_id": "arxiv:2612.16459v2",
@@ -1534,7 +1534,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-21T06:58:43.842072+00:00"
+    "last_checked_at": "2026-12-21T08:04:53.634377+00:00"
   },
   {
     "paper_id": "arxiv:2612.12748v1",
@@ -1563,7 +1563,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-21T06:58:43.842118+00:00"
+    "last_checked_at": "2026-12-21T08:04:53.634437+00:00"
   },
   {
     "paper_id": "arxiv:2612.05952v1",
@@ -1592,7 +1592,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-21T06:58:43.842164+00:00"
+    "last_checked_at": "2026-12-21T08:04:53.634500+00:00"
   },
   {
     "paper_id": "arxiv:2612.26169v1",
@@ -1621,7 +1621,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-21T06:58:49.672409+00:00"
+    "last_checked_at": "2026-12-21T08:05:11.845885+00:00"
   },
   {
     "paper_id": "arxiv:2612.26104v1",
@@ -1650,7 +1650,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-21T06:58:49.672454+00:00"
+    "last_checked_at": "2026-12-21T08:05:11.845950+00:00"
   },
   {
     "paper_id": "arxiv:2612.23838v1",
@@ -1679,7 +1679,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-21T06:58:49.672507+00:00"
+    "last_checked_at": "2026-12-21T08:05:11.846016+00:00"
   },
   {
     "paper_id": "arxiv:2612.22460v1",
@@ -1708,7 +1708,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-21T06:58:49.672552+00:00"
+    "last_checked_at": "2026-12-21T08:05:11.846073+00:00"
   },
   {
     "paper_id": "arxiv:2612.21830v1",
@@ -1737,7 +1737,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-21T06:58:49.672586+00:00"
+    "last_checked_at": "2026-12-21T08:05:11.846119+00:00"
   },
   {
     "paper_id": "arxiv:2612.24358v1",
@@ -1766,7 +1766,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-21T06:58:49.672621+00:00"
+    "last_checked_at": "2026-12-21T08:05:11.846167+00:00"
   },
   {
     "paper_id": "arxiv:2612.13387v1",
@@ -1795,7 +1795,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-21T06:58:49.672758+00:00"
+    "last_checked_at": "2026-12-21T08:05:11.846353+00:00"
   },
   {
     "paper_id": "arxiv:2612.31244v1",
@@ -1824,7 +1824,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-21T06:58:55.487245+00:00"
+    "last_checked_at": "2026-12-21T08:05:32.581362+00:00"
   },
   {
     "paper_id": "arxiv:2612.31051v1",
@@ -1853,7 +1853,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-21T06:58:55.487315+00:00"
+    "last_checked_at": "2026-12-21T08:05:32.581456+00:00"
   },
   {
     "paper_id": "arxiv:2612.30771v1",
@@ -1882,7 +1882,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-21T06:58:55.487362+00:00"
+    "last_checked_at": "2026-12-21T08:05:32.581523+00:00"
   },
   {
     "paper_id": "arxiv:2612.30646v1",
@@ -1911,7 +1911,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-21T06:58:55.487407+00:00"
+    "last_checked_at": "2026-12-21T08:05:32.581589+00:00"
   },
   {
     "paper_id": "arxiv:2612.30514v1",
@@ -1940,7 +1940,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-21T06:58:55.487450+00:00"
+    "last_checked_at": "2026-12-21T08:05:32.581649+00:00"
   },
   {
     "paper_id": "arxiv:2612.30448v1",
@@ -1969,7 +1969,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-21T06:58:55.487499+00:00"
+    "last_checked_at": "2026-12-21T08:05:32.581718+00:00"
   },
   {
     "paper_id": "arxiv:2612.30310v1",
@@ -1998,7 +1998,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-21T06:58:55.487546+00:00"
+    "last_checked_at": "2026-12-21T08:05:32.581782+00:00"
   },
   {
     "paper_id": "arxiv:2612.30283v1",
@@ -2027,7 +2027,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-21T06:58:55.487605+00:00"
+    "last_checked_at": "2026-12-21T08:05:32.581874+00:00"
   },
   {
     "paper_id": "arxiv:2612.30088v1",
@@ -2056,7 +2056,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-21T06:58:55.487639+00:00"
+    "last_checked_at": "2026-12-21T08:05:32.581922+00:00"
   },
   {
     "paper_id": "arxiv:2612.26010v1",
@@ -2085,7 +2085,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-21T06:59:01.408336+00:00"
+    "last_checked_at": "2026-12-21T08:05:52.736605+00:00"
   },
   {
     "paper_id": "arxiv:2612.25832v1",
@@ -2114,7 +2114,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-21T06:59:01.408376+00:00"
+    "last_checked_at": "2026-12-21T08:05:52.736659+00:00"
   },
   {
     "paper_id": "arxiv:2612.16953v1",
@@ -2143,7 +2143,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-21T06:59:01.408477+00:00"
+    "last_checked_at": "2026-12-21T08:05:52.736791+00:00"
   },
   {
     "paper_id": "arxiv:2612.15218v1",
@@ -2172,7 +2172,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-21T06:59:01.408521+00:00"
+    "last_checked_at": "2026-12-21T08:05:52.736871+00:00"
   },
   {
     "paper_id": "arxiv:2612.14817v1",
@@ -2201,7 +2201,7 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-21T06:59:01.408568+00:00"
+    "last_checked_at": "2026-12-21T08:05:52.736935+00:00"
   },
   {
     "paper_id": "arxiv:2612.14665v1",
@@ -2230,6 +2230,6 @@
     "relevance_score": 0.0,
     "curation_status": "inbox",
     "notes": "",
-    "last_checked_at": "2026-12-21T06:59:01.408613+00:00"
+    "last_checked_at": "2026-12-21T08:05:52.736997+00:00"
   }
 ]
