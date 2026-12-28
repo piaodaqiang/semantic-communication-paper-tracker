@@ -1,6 +1,6 @@
 # Daily Inbox Summary
 
-新增/候选论文数量：62
+新增/候选论文数量：70
 
 ## 候选论文
 - Mobius: Bridging Mutual Supervision and Compensation between LVLMs and SAMs for Trustworthy Medical Vision-Language Systems (2026) | http://arxiv.org/abs/2612.40858v1
@@ -39,22 +39,17 @@
 - Structured Spectral Compression based Low-Bitrate Secure Speech Communications for Internet of Things assisted Non-Terrestrial Networks (2026) | http://arxiv.org/abs/2607.19092v1
 - Semantic Communications in the THz Band (2026) | http://arxiv.org/abs/2607.07455v1
 - Image Semantic Communication with Quadtree Partition-based Coding (2025) | http://arxiv.org/abs/2512.05395v1
+- LiSAT: Data-Driven Semantic-Adaptive Waveform Optimization for 6G Internet of Everything Networks (2026) | https://doi.org/10.3390/fi0004763443
+- Time-Aware Confidence-Driven Semantic Offloading with Lightweight Protection in UAV-IoT Networks (2026) | https://atbuscienceforum.com.ng/index.php/jpas/article/view/794
+- NOMA-Assisted Adaptive Semantic Communication for Multimodal UAV Edge Computing in Low-Altitude 3D Urban Networks (2026) | https://arxiv.org/abs/2612.30881
+- R-FSQ for DeepSC Text Transmission over Fading Channels (2026) | https://doi.org/10.37936/ecti-eec.2027251.265776
+- Contextual Memory-Enhanced Source Coding for Low-SNR Communications (2026) | https://doi.org/10.1109/lwc.2026.3764493
+- Power-Efficient Semantic Communications in Multibeam LEO Satellite Networks (2026) | https://doi.org/10.1109/lwc.2026.3764251
+- In-Network Task-Aware Tile Admission for Satellite Image Delivery (2026) | https://arxiv.org/abs/2612.20386
+- World Models as Non-Fading Diversity: Probabilistic 3D JEPA for Hybrid Digital-Analog Semantic Communication (2026) | https://arxiv.org/abs/2612.20446
 - Knowledge-Enhanced Network Semantic Communication Optimized with Multiple Objectives (2026) | http://arxiv.org/abs/2612.32688v1
 - BiLCS: Dual-View Cut Learning with Bipartite-aware Local Conductance for Attributed Bipartite Community Search (Full Paper) (2026) | http://arxiv.org/abs/2612.28501v1
 - MAPER: Multipath-driven Active Propagation Environment Reconstruction for Wireless Spatial Intelligence (2026) | http://arxiv.org/abs/2612.25798v1
 - From mentoring to co-creation: research visions for trustworthy data \&amp; AI pipelines from the ADBIS 2025 doctoral consortium school (2026) | http://arxiv.org/abs/2612.24091v1
 - Qwen-Image-2.1: A General, Fast, and Strong Open Image Generation Foundation Model (2026) | http://arxiv.org/abs/2612.18943v1
 - VGTT: Feed-Forward Visual Geometry Token Transmission for 6G Immersive Communication (2026) | http://arxiv.org/abs/2612.18012v1
-- Physical-Semantic Guided Underwater Image Enhancement via Label-Free Transmission Estimation (2026) | http://arxiv.org/abs/2612.40838v1
-- Breaking the High-Frequency Transmission Bottleneck of SAM3 for Complex Scene Segmentation (2026) | http://arxiv.org/abs/2612.33088v1
-- DJSCC-DiVeQ: Differentiable Hard Quantization for Constellation-Constrained Semantic Image Transmission (2026) | http://arxiv.org/abs/2612.26169v1
-- Task-Importance-Guided Semantic Image Transmission for UAV Reconnaissance (2026) | http://arxiv.org/abs/2612.26104v1
-- PrivGate: On-Device Disclosure Control against Cumulative Privacy Leakage in LLM Conversations (2026) | http://arxiv.org/abs/2612.23838v1
-- Allo3DLM: Video-Free Motion Captioning in the Context of Environment (2026) | http://arxiv.org/abs/2612.41351v1
-- Beyond Full Rank: Jacobian Volume Inversion in Gaussianized JEPAs (2026) | http://arxiv.org/abs/2612.41268v1
-- Plan Where You Can Predict: Continuous Visual Semantics for Video Generation (2026) | http://arxiv.org/abs/2612.41068v1
-
-## 抓取错误
-- OpenAlex:semantic communications: <HTTPError 429: 'Too Many Requests'>
-- OpenAlex:goal-oriented communication: <HTTPError 429: 'Too Many Requests'>
-- OpenAlex:DeepSC: <HTTPError 429: 'Too Many Requests'>
