@@ -1,0 +1,55 @@
+# Daily Inbox Summary
+
+新增/候选论文数量：118
+
+## 候选论文
+- Semantic and Provenance-Aware Selection of Incident Response Playbooks through Attack-Graph-Based Repository Enrichment (2026) | http://arxiv.org/abs/2612.50988v1
+- From Signals to Evidence: Interpretable Underwater Acoustic Target Sensing with Large Language Model - Part III: Cooperative Sensing via Semantic Fusion (2026) | http://arxiv.org/abs/2612.50604v1
+- LLM Reasoning within Hierarchical Task Planning for UAV Teams under Unreliable Communication (2026) | http://arxiv.org/abs/2612.50345v1
+- MM-ImpBench: Measuring Multimodal Implicitness for Graded Evaluation of Vision--Language Models (2026) | http://arxiv.org/abs/2612.49855v1
+- Bridging Theory and Practice through LLM-Driven Knowledge Graph Construction (2026) | http://arxiv.org/abs/2612.49363v1
+- Heterogeneous Joint Detection for Uplink NOMA with Coexisting Semantic and Bit Users (2026) | http://arxiv.org/abs/2612.47796v1
+- A Mathematical Theory of AI Flow for Communication (2026) | http://arxiv.org/abs/2612.47569v1
+- Inference-Centric Semantic Communication for Foundation-Model-Assisted Wireless Inference (2026) | http://arxiv.org/abs/2612.45920v1
+- Rethinking Progress in Attribute-Missing Graph Clustering: A Benchmark and a Simple Scalable Framework (2026) | http://arxiv.org/abs/2612.45764v1
+- Priority-Aware Cooperative Semantic Communication for Resource-Constrained Edge Networks (2026) | http://arxiv.org/abs/2612.45566v1
+- Under Reference Points, Why Silence: A Q-Methodological Typological Study on Reference Point Configurations in Chinese College Students' Perceptions of Oral Classroom Risk (2027) | https://doi.org/10.68893/eip005
+- At the End of the World: A Transdisciplinary Approach to the Apocalyptic Imaginary in the Past and Present (2027) | https://doi.org/10.1515/9783112236635
+- Revisiting “Grace” and “Peace” in the Opening and Closing Section of Paul’s Letters: A Contribution to the Church’s Efforts to Proclaim and Pursue Peace (2027) | https://doi.org/10.46222/pharosjot.107.404
+- مفاهيم ودلالات الخداع اللفظية وغير اللفظية في اللغة الكردية (2027) | https://doi.org/10.66026/ss6k8n93
+- Investigating Special Education Teachers Perspectives and Recommendations on Privacy Education for Individuals with Intellectual Disabilities (2027) | https://doi.org/10.23863/kalem.2026.364
+- Sutradhara : An Intelligent Orchestrator-Engine Co-design for Tool-based Agentic Inference (2027) | https://doi.org/10.1145/3845814.3850086
+- TIRx: A Unified Tile Primitive ML Compiler Across Heterogeneous Backends (2027) | https://doi.org/10.1145/3845814.3850059
+- NanoCP: Taming Load Imbalance in Data-Expert Parallel Decoding under Variable-Length Workloads (2027) | https://doi.org/10.1145/3845814.3850079
+- Trident: Efficient Load Verification for Yoked Surface Codes using a Three-Level Memory Hierarchy (2027) | https://doi.org/10.1145/3845814.3850031
+- Beyond LLM Serving: Characterizing Vision-Language-Action Workloads for Embodied AI System Design (2027) | https://doi.org/10.1145/3845814.3850089
+- safeL4: Rethinking Safe-Language-Based Single Address Space Microkernels (2027) | https://doi.org/10.1145/3845814.3850085
+- Finding Performance Regressions in GPU Compilers (2027) | https://doi.org/10.1145/3845814.3850066
+- Indonesian Teachers’ Perceptions About the Potential of Technology-Enhanced Language Assessment (TELA) (2027) | https://doi.org/10.48311/lrr/lrr.2025.116291.0
+- Automated field boundary detection using computer vision and remote sensing (2027) | https://doi.org/10.11591/csit.v8i1.p36-42
+- Wireless sensor networks and internet of things for crop monitoring in precision agriculture: from bibliometric analysis to a short survey (2027) | https://doi.org/10.11591/csit.v8i1.p120-133
+- BrainMD: explainable hybrid liquid AI for robust neurodiagnostics in low-resource areas (2027) | https://doi.org/10.11591/csit.v8i1.p187-206
+- Enhancing Learning Assessments with Generative AI: A GPT-4 Framework for Learning Outcomes-Driven Education (2027) | https://doi.org/10.18576/amis/210201
+- Learning Nonlinear Waveform Fusion Across Scales for Task-Oriented Integrated Sensing and Communication (2026) | http://arxiv.org/abs/2612.42473v1
+- Toward Intelligence-as-a-Resource in Physical AI: Definition, Metrics, and Framework (2026) | http://arxiv.org/abs/2612.41705v1
+- LitchiCore: A Task-Oriented Physics Engine for Real-to-Sim-to-Real Robot Learning (2026) | http://arxiv.org/abs/2612.40699v2
+- Semantic-Channel Decoding Interaction with Adaptive Multimodal Fusion for Task-Oriented Token Communications (2026) | http://arxiv.org/abs/2612.40522v1
+- Mission-Time-Constrained SC3 Co-Design for the Internet of Embodied AI Agents (2026) | http://arxiv.org/abs/2612.40344v1
+- SatToken: Reliability-Aware Token Communication for LEO Satellite-Ground Collaborative Inference (2026) | http://arxiv.org/abs/2612.39223v1
+- Pruning Control for AI Swarms (2026) | http://arxiv.org/abs/2612.38314v1
+- Energy-Calibrated Task-Oriented Communication for Cooperative Multi-UAV Edge Inference (2026) | http://arxiv.org/abs/2612.28386v1
+- Improving the Quality of Microeconomics Courses for International Students: A "Study in China" Brand Perspective (2027) | https://doi.org/10.68893/eip009
+- Retrospection on the Role of Total Physical Response (TPR) Approach for Enhancing Young Learners' English-Language Acquisition (2027) | https://doi.org/10.68893/eip013
+- Teachers’ Perceptions of Student Misbehavior and Disciplinary Measures in Philippine Basic Education Classroom (2027) | https://doi.org/10.47772/ijriss.2026.101200291
+- The Development of ABRAVE Model and Measure of Leadership (2027) | https://researchportal.murdoch.edu.au/esploro/outputs/doctoral/The-Development-of-ABRAVE-Model-and/991005821347807891
+- Short-form video and microlearning in English language education: A bibliometric and science mapping review (2027) | https://doi.org/10.33902/jpsp.202646584
+- Harnessing Polarization-Aware Movable Antennas for Covert Communication (2026) | http://arxiv.org/abs/2612.39300v1
+- FOVI-Dex: Foveation enables efficient perceptive learning of dexterous manipulation in simulation (2026) | http://arxiv.org/abs/2612.35975v1
+- Decolonising Australian Computing Education: A Critical Political Economy Framework for Neoliberal Resistance and Indigenous Self-Determination (2026) | http://arxiv.org/abs/2612.31893v1
+- AI-Enabled BMS Architecture with Security-by-Design and Systematic TARA per ISO/SAE 21434 (2026) | http://arxiv.org/abs/2612.31744v1
+- Matryoshka Semantic Learning: Goal-Oriented Wireless Communication (2026) | http://arxiv.org/abs/2612.29112v1
+- Compact Rotated-Wire Parasitic Composites for Enhanced-Gain Circularly Polarized Radiation from a Single-Fed Straight Dipole (2026) | http://arxiv.org/abs/2612.00343v1
+- Edge Computing for IoT-Enabled Smart Cities: A Review of Middleware, Explainable AI, and User Behavior Analytics (2026) | http://arxiv.org/abs/2611.23310v1
+- Reference-Dependent Utility Optimization for Goal-Oriented Communication Systems (2026) | http://arxiv.org/abs/2611.12480v1
+- Semantic Extraction Framework for Goal-Oriented V2X Communication Supporting Safe Intersection Passage (2026) | http://arxiv.org/abs/2611.09118v1
+- From Feedback to Feedforward: AI-Enhanced Formative Assessment for Self-Evaluation in EFL Non-English Majorsand’ Listeningand–Speaking Development (2027) | https://doi.org/10.48311/lrr.2026.117091.82932
